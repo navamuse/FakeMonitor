@@ -2,7 +2,7 @@
 
 **A "second monitor" for people who only have one.** It shows a live copy of any window (your browser, a chat, a guide) in a small floating frame on top of your game.
 
-[Español](#español) · [Download](https://github.com/navamuse/FakeMonitor/releases)
+[Español](#español) · [Download](https://github.com/navamuse/FakeMonitor/releases/latest) · [Support it on Ko-fi](https://ko-fi.com/navamuse)
 
 ![Illustration: a game with a small floating frame in the corner](docs/fake-monitor.svg)
 
@@ -41,6 +41,10 @@ Click the picture to bring the original window to the front, for example to paus
 
 - If it closes unexpectedly, open it again: it puts the windows back in place.
 - To report a bug, [open an issue](https://github.com/navamuse/FakeMonitor/issues) with your Windows version, the game and `FakeMonitor.log`. The log does not store window titles or web pages.
+
+## Support
+
+Fake Monitor is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/navamuse). It is completely optional, and reporting a bug helps just as much.
 
 ---
 
@@ -83,3 +87,7 @@ Un clic en la imagen trae la ventana original al frente, por ejemplo para pausar
 
 - Si se cierra de golpe, ábrelo de nuevo: devuelve las ventanas a su lugar.
 - Para avisar de un error, [abre un issue](https://github.com/navamuse/FakeMonitor/issues) con tu versión de Windows, el juego y `FakeMonitor.log`. Ese registro no guarda títulos de ventanas ni páginas.
+
+### Apoyar el proyecto
+
+Fake Monitor es gratis. Si te sirve, puedes [invitarme un café en Ko-fi](https://ko-fi.com/navamuse). Es totalmente opcional, y avisar de un error ayuda igual.
